@@ -1,7 +1,7 @@
 import cv2
 import numpy as np
 import math
-
+print("jose solis nc 1472")
 # Ruta de la imagen proporcionada
 ruta_imagen = 'bosque.jpeg'
 
